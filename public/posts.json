@@ -1,0 +1,62 @@
+[
+  {
+    "id": 1,
+    "title": "Getting Started with React",
+    "excerpt": "Learn the fundamentals of React and understand how components help you build modern web applications.",
+    "author": "Rahul Sharma",
+    "date": "2026-07-10",
+    "category": "React",
+    "readTime": "5 min read",
+    "image": "https://images.unsplash.com/photo-1633356122544-f134324a6cee?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 2,
+    "title": "Understanding JavaScript ES6",
+    "excerpt": "Explore modern JavaScript features including arrow functions, destructuring, promises, and modules.",
+    "author": "Aman Verma",
+    "date": "2026-07-12",
+    "category": "JavaScript",
+    "readTime": "7 min read",
+    "image": "https://images.unsplash.com/photo-1627398242454-45a1465c2479?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 3,
+    "title": "Building Responsive Websites",
+    "excerpt": "Learn how to create websites that work perfectly across desktops, tablets, and mobile devices.",
+    "author": "Priya Singh",
+    "date": "2026-07-14",
+    "category": "Web Development",
+    "readTime": "6 min read",
+    "image": "https://images.unsplash.com/photo-1498050108023-c5249f4df085?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 4,
+    "title": "Introduction to Node.js",
+    "excerpt": "Understand how Node.js works and how it can be used to build scalable backend applications.",
+    "author": "Rohit Kumar",
+    "date": "2026-07-16",
+    "category": "Node.js",
+    "readTime": "8 min read",
+    "image": "https://images.unsplash.com/photo-1555066931-4365d14bab8c?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 5,
+    "title": "Why Developers Should Learn Git",
+    "excerpt": "Discover why Git and GitHub are essential tools for modern software development and collaboration.",
+    "author": "Neha Gupta",
+    "date": "2026-07-18",
+    "category": "Tools",
+    "readTime": "4 min read",
+    "image": "https://images.unsplash.com/photo-1556075798-4825dfaaf498?auto=format&fit=crop&w=800&q=80"
+  },
+  {
+    "id": 6,
+    "title": "Building Your First MERN Project",
+    "excerpt": "A beginner-friendly guide to understanding the architecture of a full-stack MERN application.",
+    "author": "Vikas Joshi",
+    "date": "2026-07-20",
+    "category": "MERN",
+    "readTime": "10 min read",
+    "image": "https://images.unsplash.com/photo-1517694712202-14dd9538aa97?auto=format&fit=crop&w=800&q=80"
+  }
+]
